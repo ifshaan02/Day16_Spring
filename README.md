@@ -1,2 +1,3 @@
 # Day16_Spring
 One to One-Unidirectional Mapping-Spring JPA/Hibernate
+A One-to-One Unidirectional Mapping in JPA/Hibernate represents a relationship where one entity is linked to exactly one other entity, and the association is maintained only in one direction. The owning entity contains the reference and the foreign key definition, while the target entity remains unaware of the relationship. This setup is defined using the `@OneToOne` annotation along with `@JoinColumn` to control the foreign key mapping. It is typically used to enforce a strict one-to-one relationship with clear ownership, simplifying navigation and maintaining database integrity without introducing bidirectional complexity.
